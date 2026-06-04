@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# pytest
+.pytest_cache/
+
+# Test artifacts (screenshots, traces, videos)
+artifacts/
+
+# Allure reports
+allure-results/
+
+# Environment / secrets
+.env
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
